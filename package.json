@@ -40,9 +40,8 @@
     "precompile": "yarn clean",
     "compile": "waffle .waffle.json",
     "postcompile": "yarn copy-v1-artifacts",
-    "pretest": "yarn compile",
-    "test": "mocha",
-    "prepublishOnly": "yarn test"
+    "test": "bash scripts/test-disposable.sh",
+    "prepublishOnly": "yarn compile && mocha"
   },
   "license": "GPL-3.0-or-later"
 }
